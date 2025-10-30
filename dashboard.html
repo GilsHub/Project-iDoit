@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - iDoit</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="menu-bar">
+        <div class="menu-left">
+            <div class="menu-dropdown">
+                <button class="menu-app-btn" id="appMenuBtn">iDoit</button>
+                <div class="dropdown-content" id="dropdownMenu">
+                    <a href="dashboard.html" class="dropdown-item">DashBoard</a>
+                    <a href="index.html" class="dropdown-item">iTask</a>
+                    <a href="#" class="dropdown-item">iDiary</a>
+                    <div class="dropdown-divider"></div>
+                    <a href="#" class="dropdown-item">Settings</a>
+                    <a href="#" class="dropdown-item">Help</a>
+                </div>
+            </div>
+        </div>
+        <div class="menu-right">
+            <div class="menu-item weather" id="weather">
+                <span class="weather-icon">☀️</span>
+                <span class="weather-temp" id="temperature">--°C</span>
+            </div>
+            <div class="menu-item location" id="location">Loading...</div>
+            <div class="menu-item time" id="currentTime">00:00:00</div>
+        </div>
+    </div>
+
+    <div class="dark-mode-toggle">
+        <input type="checkbox" id="darkModeToggle" class="toggle-checkbox">
+        <label for="darkModeToggle" class="toggle-label">
+            <span class="toggle-button"></span>
+        </label>
+    </div>
+
+    <div class="container">
+        <div class="dashboard-app">
+            <header>
+                <h1>Dashboard</h1>
+                <p class="date" id="currentDate"></p>
+            </header>
+
+            <div class="dashboard-content">
+                <!-- 콘텐츠는 나중에 추가 예정 -->
+            </div>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

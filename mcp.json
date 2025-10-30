@@ -1,0 +1,14 @@
+{
+  "name": "MyLocalMCP",
+  "version": "1.0.0",
+  "description": "My local Claude MCP test server",
+  "servers": {
+    "local-mcp-server": {
+      "command": "node",
+      "args": ["server.js"],
+      "env": {
+        "ANTHROPIC_API_KEY": "${ANTHROPIC_API_KEY}"
+      }
+    }
+  }
+}

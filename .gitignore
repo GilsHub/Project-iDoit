@@ -1,0 +1,6 @@
+# 환경 변수 파일
+.env
+
+# Node.js 프로젝트라면 추가하면 좋아요
+node_modules/
+npm-debug.log*

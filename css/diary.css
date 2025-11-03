@@ -1,0 +1,713 @@
+/* Diary Specific Styles */
+
+/* iDiary 페이지의 container는 넓게 */
+.diary-app {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    border: 1px solid #e9ecef;
+}
+
+/* iDiary의 container 오버라이드 */
+body:has(.diary-app) .container {
+    max-width: 95% !important;
+    width: 95% !important;
+}
+
+.diary-container {
+    padding: 30px;
+    padding-bottom: 54px;
+    min-height: calc(100vh - 30px - 50px - 40px - 104px);
+    position: relative;
+}
+
+/* Write Section */
+.diary-write-section {
+    display:none;
+}
+
+.write-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.write-header h2 {
+    font-size: 1.5rem;
+    color: #2c3e50;
+    margin: 0;
+}
+
+.btn-close {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: #6c757d;
+    cursor: pointer;
+    padding: 5px 10px;
+    transition: color 0.3s ease;
+}
+
+.btn-close:hover {
+    color: #2c3e50;
+}
+
+.diary-input-title {
+    width: 33%;
+    max-width: 100%;
+    padding: 15px 20px;
+    border: 2px solid #e9ecef;
+    border-radius: 12px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.diary-input-title:focus {
+    border-color: #adb5bd;
+    box-shadow: 0 0 0 3px rgba(173, 181, 189, 0.1);
+}
+
+.diary-textarea {
+    width: 100%;
+    min-height: 300px;
+    padding: 20px;
+    border: 2px solid #e9ecef;
+    border-radius: 12px;
+    font-size: 1rem;
+    line-height: 1.8;
+    resize: vertical;
+    outline: none;
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+.diary-textarea:focus {
+    border-color: #adb5bd;
+    box-shadow: 0 0 0 3px rgba(173, 181, 189, 0.1);
+}
+
+/* Image Upload */
+.image-upload-section {
+    margin: 20px 0;
+}
+
+.upload-label {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #f8f9fa;
+    border: 2px dashed #dee2e6;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+    color: #6c757d;
+}
+
+.upload-label:hover {
+    background: #e9ecef;
+    border-color: #adb5bd;
+}
+
+.image-preview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.image-preview-item {
+    position: relative;
+    width: 100%;
+    padding-bottom: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #f8f9fa;
+}
+
+.image-preview-item img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-remove-btn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s ease;
+}
+
+.image-remove-btn:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+/* Write Actions */
+.write-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    justify-content: flex-end;
+}
+
+.btn-save, .btn-cancel {
+    padding: 10px 24px;
+    border: none;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.btn-save {
+    background: #000000;
+    color: white;
+}
+
+.btn-save:hover {
+    background: #333333;
+    transform: translateY(-2px);
+}
+
+.btn-cancel {
+    background: #e9ecef;
+    color: #6c757d;
+}
+
+.btn-cancel:hover {
+    background: #dee2e6;
+}
+
+/* List Section */
+.diary-list-section {
+    display: block;
+    position: static;
+    min-height: 400px;
+}
+
+.list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.list-header h2 {
+    font-size: 1.5rem;
+    color: #2c3e50;
+    margin: 0;
+}
+
+.btn-new-diary {
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+    padding: 16px 28px;
+    background: #000000;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 100;
+}
+
+.btn-new-diary:hover {
+    background: #333333;
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Search Section */
+.search-section {
+    position: relative;
+    margin-bottom: 25px;
+    max-width: 33%;
+}
+
+.search-input {
+    width: 100%;
+    padding: 15px 45px 15px 20px;
+    border: 2px solid #e9ecef;
+    border-radius: 12px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.search-input:focus {
+    border-color: #adb5bd;
+    box-shadow: 0 0 0 3px rgba(173, 181, 189, 0.1);
+}
+
+.btn-search-clear {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #6c757d;
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 5px 10px;
+    opacity: 0;
+    transition: all 0.3s ease;
+    pointer-events: none;
+}
+
+.btn-search-clear.visible {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.btn-search-clear:hover {
+    color: #2c3e50;
+}
+
+/* Diary List */
+.diary-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+    gap: 20px;
+}
+
+.diary-card {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    overflow: hidden;
+    word-wrap: break-word;
+    word-break: break-word;
+}
+
+.diary-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transform: translateY(-3px);
+}
+
+.diary-card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 10px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 100%;
+}
+
+.diary-card-date {
+    font-size: 0.85rem;
+    color: #adb5bd;
+    margin-bottom: 12px;
+}
+
+.diary-card-preview {
+    font-size: 0.95rem;
+    color: #6c757d;
+    line-height: 1.6;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    word-wrap: break-word;
+    word-break: break-word;
+    width: 100%;
+}
+
+.diary-card-images {
+    display: flex;
+    gap: 5px;
+    margin-top: 12px;
+    overflow: hidden;
+}
+
+.diary-card-image {
+    width: 50px;
+    height: 50px;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 80px 20px;
+    color: #6c757d;
+}
+
+.empty-state p {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.empty-state small {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* Pagination */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.pagination-btn {
+    padding: 8px 16px;
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: #6c757d;
+    transition: all 0.3s ease;
+}
+
+.pagination-btn:hover:not(:disabled) {
+    background: #e9ecef;
+    color: #2c3e50;
+}
+
+.pagination-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.pagination-btn.active {
+    background: #000000;
+    color: white;
+    border-color: #000000;
+}
+
+.pagination-info {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin: 0 10px;
+}
+
+/* Detail Section */
+.diary-detail-section {
+    display: none;
+}
+
+.detail-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 1px solid #e9ecef;
+}
+
+.btn-back {
+    padding: 12px 24px;
+    background: #f8f9fa;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    color: #6c757d;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.btn-back:hover {
+    background: #e9ecef;
+    color: #2c3e50;
+}
+
+.detail-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-edit, .btn-delete {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.btn-edit {
+    background: #000000;
+    color: white;
+}
+
+.btn-edit:hover {
+    background: #333333;
+    transform: translateY(-2px);
+}
+
+.btn-delete {
+    background: #e9ecef;
+    color: #6c757d;
+}
+
+.btn-delete:hover {
+    background: #dee2e6;
+    color: #495057;
+    transform: translateY(-2px);
+}
+
+.detail-content {
+    max-width: 800px;
+}
+
+.detail-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.detail-date {
+    font-size: 0.9rem;
+    color: #adb5bd;
+    margin-bottom: 30px;
+}
+
+.detail-images {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.detail-image {
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.detail-image:hover {
+    transform: scale(1.05);
+}
+
+.detail-text {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #2c3e50;
+    white-space: pre-wrap;
+}
+
+/* Dark Mode */
+body.dark-mode .diary-app {
+    background: #2d2d2d;
+    border-color: #404040;
+}
+
+body.dark-mode .write-header h2,
+body.dark-mode .list-header h2,
+body.dark-mode .detail-title {
+    color: #ffffff;
+}
+
+body.dark-mode .btn-close {
+    color: #adb5bd;
+}
+
+body.dark-mode .btn-close:hover {
+    color: #ffffff;
+}
+
+body.dark-mode .diary-input-title,
+body.dark-mode .diary-textarea {
+    background: #1a1a1a;
+    border-color: #404040;
+    color: #ffffff;
+}
+
+body.dark-mode .diary-input-title::placeholder,
+body.dark-mode .diary-textarea::placeholder {
+    color: #6c757d;
+}
+
+body.dark-mode .upload-label {
+    background: #404040;
+    border-color: #6c757d;
+    color: #adb5bd;
+}
+
+body.dark-mode .upload-label:hover {
+    background: #4a4a4a;
+}
+
+body.dark-mode .btn-save {
+    background: #ffffff;
+    color: #000000;
+}
+
+body.dark-mode .btn-save:hover {
+    background: #e9ecef;
+}
+
+body.dark-mode .btn-cancel,
+body.dark-mode .btn-back,
+body.dark-mode .btn-delete {
+    background: #404040;
+    color: #adb5bd;
+}
+
+body.dark-mode .btn-cancel:hover,
+body.dark-mode .btn-back:hover {
+    background: #4a4a4a;
+    color: #ffffff;
+}
+
+body.dark-mode .btn-delete:hover {
+    background: #4a4a4a;
+    color: #ffffff;
+}
+
+body.dark-mode .detail-footer {
+    border-top-color: #404040;
+}
+
+body.dark-mode .btn-new-diary {
+    background: #ffffff;
+    color: #000000;
+}
+
+body.dark-mode .btn-new-diary:hover {
+    background: #e9ecef;
+}
+
+body.dark-mode .search-input {
+    background: #1a1a1a;
+    border-color: #404040;
+    color: #ffffff;
+}
+
+body.dark-mode .search-input::placeholder {
+    color: #6c757d;
+}
+
+body.dark-mode .search-input:focus {
+    border-color: #6c757d;
+    box-shadow: 0 0 0 3px rgba(108, 117, 125, 0.1);
+}
+
+body.dark-mode .btn-search-clear {
+    color: #adb5bd;
+}
+
+body.dark-mode .btn-search-clear:hover {
+    color: #ffffff;
+}
+
+body.dark-mode .diary-card {
+    background: #363636;
+    border-color: #404040;
+}
+
+body.dark-mode .diary-card-title {
+    color: #ffffff;
+}
+
+body.dark-mode .diary-card-preview,
+body.dark-mode .detail-text {
+    color: #e9ecef;
+}
+
+body.dark-mode .btn-edit {
+    background: #ffffff;
+    color: #000000;
+}
+
+body.dark-mode .btn-edit:hover {
+    background: #e9ecef;
+}
+
+body.dark-mode .empty-state {
+    color: #adb5bd;
+}
+
+body.dark-mode .pagination-btn {
+    background: #404040;
+    border-color: #6c757d;
+    color: #adb5bd;
+}
+
+body.dark-mode .pagination-btn:hover:not(:disabled) {
+    background: #4a4a4a;
+    color: #ffffff;
+}
+
+body.dark-mode .pagination-btn.active {
+    background: #ffffff;
+    color: #000000;
+    border-color: #ffffff;
+}
+
+body.dark-mode .pagination-info {
+    color: #adb5bd;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .diary-container {
+        padding: 20px;
+        padding-bottom: 80px;
+    }
+
+    .diary-list {
+        grid-template-columns: 1fr;
+    }
+
+    .search-section {
+        max-width: 100%;
+    }
+
+    .diary-input-title {
+        width: 100%;
+    }
+
+    .detail-images {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    }
+
+    .write-actions {
+        flex-direction: column;
+    }
+
+    .btn-new-diary {
+        bottom: 20px;
+        right: 20px;
+        padding: 14px 24px;
+        font-size: 1rem;
+    }
+}
